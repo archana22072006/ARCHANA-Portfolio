@@ -1,0 +1,184 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Background Animation */
+body {
+  background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #1b2735);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+  color: white;
+  text-align: center;
+  line-height: 1.6;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Navigation */
+nav {
+  position: sticky;
+  top: 0;
+  background: rgba(0,0,0,0.7);
+  padding: 10px 0;
+  z-index: 1000;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 25px;
+}
+
+nav ul li a {
+  color: #ffcc00;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: white;
+  text-shadow: 0px 0px 10px #ffcc00;
+}
+
+/* Header */
+header {
+  padding: 60px 20px;
+}
+
+header .profile img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 5px solid white;
+  box-shadow: 0px 0px 25px rgba(0,0,0,0.7);
+  transition: 0.3s;
+}
+
+header .profile img:hover {
+  transform: scale(1.08);
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-top: 15px;
+  color: #ffcc00;
+}
+
+header p {
+  font-size: 1.2rem;
+  color: #ccc;
+}
+
+/* Section Styling */
+section {
+  margin: 60px 20px;
+}
+
+h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  color: #ffcc00;
+  text-shadow: 0px 0px 8px rgba(255,255,255,0.2);
+}
+
+/* About */
+#about p {
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: auto;
+  color: #eee;
+}
+
+/* Skills */
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.skill {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 18px 28px;
+  border-radius: 15px;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.skill i {
+  font-size: 1.6rem;
+  color: #ffcc00;
+}
+
+.skill:hover {
+  background: #ffcc00;
+  color: #222;
+  transform: translateY(-5px) scale(1.08);
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.4);
+}
+
+.skill:hover i {
+  color: #222;
+}
+
+/* Projects */
+#projects {
+  margin: 50px 20px;
+}
+
+.project-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 25px;
+  border-radius: 15px;
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 1.3rem;
+  transition: 0.3s;
+}
+
+.project-card i {
+  font-size: 1.6rem;
+  color: #ffcc00;
+}
+
+.project-card a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.project-card:hover {
+  background: #ffcc00;
+  color: #222;
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.4);
+}
+
+.project-card:hover a {
+  color: #222;
+}
+
+/* Footer */
+footer {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 15px;
+  margin-top: 50px;
+  font-size: 0.9rem;
+  color: #ccc;
+}
